@@ -1,4 +1,4 @@
-// import api from './api';
+import api from './api';
 
 // // POST /api/auth/register — starts the registration verification process
 // export const registerUser = async ({ name, email, password }) => {
